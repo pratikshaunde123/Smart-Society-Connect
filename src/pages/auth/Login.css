@@ -1,0 +1,183 @@
+/* Page ani background photo */
+.society-login {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 4vh 5vw;
+  color: #0c124b;
+  color-scheme: light;
+  background: #d9d9fd url('./society.png') center/100% 100% no-repeat;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Login card */
+.glass-login {
+  width: clamp(390px, 36vw, 610px);
+  padding: clamp(24px, 4vh, 54px) clamp(22px, 3vw, 52px);
+  text-align: center;
+  border: 3px solid transparent;
+  border-radius: clamp(36px, 4vw, 72px);
+  background: linear-gradient(135deg, #ecedffeb, #dbdef9ed) padding-box, linear-gradient(135deg, #fff, #73edff, #fff 19%, #ffcfff, #fff 45%, #89efff, #fff 74%, #ffbaff, #fff) border-box;
+  box-shadow: inset 0 0 5px 3px white, inset 0 0 22px #a5acf0, 0 14px 35px #4d409c30, 0 3px 6px #fff;
+}
+
+/* Logo ani heading */
+.society-mark {
+  width: 31%;
+  margin: auto;
+}
+
+.glass-login h1 {
+  font-size: clamp(36px, 3.5vw, 60px);
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: .98;
+  color: #080c41;
+}
+
+.glass-login h1 span {
+  display: block;
+  color: #7814d4;
+}
+
+.glass-login>p {
+  margin: 1.25vh 0 3.8vh;
+  font-size: clamp(15px, 1.52vw, 26px);
+}
+
+/* Form ani input fields */
+.glass-login form {
+  display: grid;
+  gap: clamp(12px, 2vh, 24px);
+}
+
+.glass-field,.glass-action {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: clamp(52px, 7.7vh, 78px);
+  border-radius: 100px;
+  border: 2px solid #ffffffee;
+  padding: 0 5%;
+  background: linear-gradient(175deg, #c8ceee55, #ffffffaa);
+  box-shadow: inset 0 3px 9px #625ea443, inset 0 -4px 6px white, 0 4px 8px #8474c132;
+}
+
+.glass-field:focus-within,.glass-login :focus-visible {
+  outline: 3px solid #5531ce;
+  outline-offset: 2px;
+}
+
+html body .society-login .glass-field input:not([type=checkbox]) {
+  width: 0;
+  flex: 1;
+  height: 100%;
+  outline: none !important;
+  border: none !important;
+  color: #10144d !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: clamp(16px, 1.4vw, 24px);
+  padding: 0;
+}
+
+.glass-field input::placeholder {
+  color: #282c57 !important;
+  opacity: 1;
+}
+
+.glass-field button {
+  padding: 10px;
+  margin-right: -10px;
+}
+
+.login-options,.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+/* Checkbox ani password reset link */
+.login-options {
+  justify-content: space-between;
+  padding: .6vh 2%;
+  font-size: clamp(13px, 1.16vw, 20px);
+  font-weight: 600;
+}
+
+.login-options input {
+  accent-color: #6323d6;
+  width: 18px;
+  height: 18px;
+}
+
+.login-options a {
+  color: #5016ad;
+  text-decoration: underline;
+}
+
+/* Sign in ani Create an account buttons */
+.glass-action {
+  justify-content: center;
+  position: relative;
+  font-size: clamp(20px, 1.75vw, 30px);
+  font-weight: 700;
+  color: #090d45;
+}
+
+.primary-login {
+  color: white;
+  background: linear-gradient(115deg, #00eaff, #1354de 22%, #4d17cc 58%, #8111d5 90%, #ff6bea);
+  box-shadow: inset 0 0 8px white, 0 5px 14px #6e36e454;
+}
+
+.primary-login svg {
+  position: absolute;
+  right: 7%;
+}
+
+.glass-action:hover {
+  filter: brightness(1.07);
+}
+
+.glass-login [role=alert] {
+  color: #941535;
+  overflow-wrap: anywhere;
+}
+
+/* Chhotya screen sathi layout */
+@media (max-width:1100px) {
+  .society-login {
+    padding: 24px 3vw;
+    background-size: cover;
+    background-position: 40% center;
+  }
+}
+
+/* Chhotya screen sathi layout */
+@media (max-width:760px) {
+  .society-login {
+    justify-content: center;
+    background-position: 76% center;
+    padding: 20px 12px;
+  }
+
+  .glass-login {
+    width: min(100%, 420px);
+    padding: 28px 18px;
+    backdrop-filter: blur(12px);
+  }
+
+  .glass-login form {
+    gap: 15px;
+  }
+
+  .glass-field,.glass-action {
+    height: 55px;
+  }
+
+  .login-options {
+    font-size: 13px;
+  }
+}

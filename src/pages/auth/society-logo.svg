@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 86">
+  <defs><linearGradient id="orbit"><stop stop-color="#00e4ff"/><stop offset="1" stop-color="#b500eb"/></linearGradient></defs>
+  <path fill="#10115d" d="M42 65V31L73 21V12L100 3V62Z"/>
+  <path fill="#7825ce" d="M100 3L121 17V55L100 62Z"/>
+  <path stroke="white" stroke-width="4" d="M49 37l17-5m-17 15 17-5m-17 15 17-5M81 20v12m9-15v12M81 38v16m9-19v16m17-34v10m7-6v9m-7 3v10m7-7v9"/>
+  <path fill="url(#orbit)" d="M32 46C-38 78 54 95 134 64Q186 40 127 34C191 53 3 89 32 46Z"/>
+</svg>
